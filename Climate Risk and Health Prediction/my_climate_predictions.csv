@@ -1,0 +1,1031 @@
+ID,location,age,predicted_climate_sensitive,risk_probability
+ID_E760D84B,"Buseyi, Iganga, Uganda",75.0,1,0.5263
+ID_6EDEA907,"Bubago, Kamuli, Uganda",50.0,1,0.6363
+ID_B9FFC8D8,"Busowobi Central, Iganga, Uganda",76.0,1,0.5522
+ID_74C6C94E,"Kayanga, Mitooma, Western Region, Uganda",90.0,1,0.5086
+ID_0E02825D,"Busowobi Central, Iganga, Uganda",8.0,1,0.532
+ID_DA1C6468,"Bubago, Kamuli, Uganda",31.0,1,0.7425
+ID_82EBD610,"Nakalama, Iganga, Uganda",25.0,1,0.628
+ID_791C412A,"Buseyi, Iganga, Uganda",2.0,1,0.8957
+ID_8FB9365C,"Busowobi Central, Iganga, Uganda",29.0,1,0.6529
+ID_724491A7,"Matovu, Bugweri, Uganda",80.0,1,0.5103
+ID_95C83AE3,"Buseyi, Iganga, Uganda",44.0,1,0.6423
+ID_6650ABA4,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",0.0,1,0.8977
+ID_92412BFC,"Busowobi Central, Iganga, Uganda",0.0,1,0.9133
+ID_257F4327,"Lubaale, Lwemiyaga, Sembabule, Uganda",0.0,1,0.9319
+ID_CD7A50F0,"Busowobi Central, Iganga, Uganda",1.0,1,0.9319
+ID_8A80F1B6,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",3.0,1,0.9151
+ID_90DB7797,"Lubaale, Lwemiyaga, Sembabule, Uganda",3.0,1,0.9035
+ID_4FF46045,"Bukoteka, Bugweri, Uganda",35.0,1,0.5214
+ID_33E6AFA0,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",72.0,1,0.5386
+ID_FF308DAB,"Busowobi Central, Iganga, Uganda",65.0,1,0.6149
+ID_E6335ACF,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",0.0,1,0.9132
+ID_00A5C192,"Nabitovu, Iganga, Uganda",0.0,1,0.9408
+ID_C644EA64,"Nabitovu, Iganga, Uganda",30.0,1,0.822
+ID_B922D5B3,"Matovu, Bugweri, Uganda",83.0,1,0.6378
+ID_4922E479,"Busowobi Central, Iganga, Uganda",66.0,1,0.6867
+ID_1B6F3B46,"Busowobi Central, Iganga, Uganda",3.0,1,0.8184
+ID_1E3C23E7,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",1.0,1,0.9431
+ID_C9E61B00,"Busowobi Central, Iganga, Uganda",0.0,1,0.9173
+ID_3A4C3214,"Bukoteka, Bugweri, Uganda",0.0,1,0.9536
+ID_B70DC075,"Busowobi Central, Iganga, Uganda",0.0,1,0.9281
+ID_37FEC45E,"Nabitovu, Iganga, Uganda",0.0,1,0.9295
+ID_04E5F26F,"Nabitovu, Iganga, Uganda",1.0,1,0.9574
+ID_CED509CF,"Nabitovu, Iganga, Uganda",0.0,1,0.9321
+ID_DCD98292,"Nabitovu, Iganga, Uganda",43.0,1,0.5293
+ID_FEFAA255,"Busowobi Central, Iganga, Uganda",47.0,1,0.6134
+ID_1C24DA16,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",0.0,1,0.9127
+ID_0FB18B11,"Matovu, Bugweri, Uganda",0.0,1,0.9367
+ID_EB1ED24C,"Buseyi, Iganga, Uganda",0.0,1,0.925
+ID_E987B903,"Bubago, Kamuli, Uganda",77.0,0,0.4181
+ID_F1BC780A,"Nakalama, Iganga, Uganda",0.0,1,0.9528
+ID_BA6C0C58,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",2.0,1,0.9214
+ID_A7CB9837,"Buseyi, Iganga, Uganda",71.0,0,0.3742
+ID_5FCD1EA3,"Buseyi, Iganga, Uganda",34.0,0,0.4263
+ID_81A71445,"Busowobi Central, Iganga, Uganda",1.0,1,0.9023
+ID_667AEDE0,"Nabitovu, Iganga, Uganda",33.0,1,0.5403
+ID_2321FB97,"Matovu, Bugweri, Uganda",2.0,1,0.9441
+ID_4738ABDA,"Kayanga, Mitooma, Western Region, Uganda",0.0,1,0.882
+ID_6DF23A45,"Buseyi, Iganga, Uganda",51.0,1,0.526
+ID_5033C878,"Lubaale, Lwemiyaga, Sembabule, Uganda",0.0,1,0.9069
+ID_64691B48,"Matovu, Bugweri, Uganda",80.0,0,0.328
+ID_B7A3CC04,"Lubaale, Lwemiyaga, Sembabule, Uganda",65.0,1,0.509
+ID_B2F4942A,"Bubago, Kamuli, Uganda",84.0,0,0.4375
+ID_4DA54BA7,"Bubago, Kamuli, Uganda",22.0,1,0.5575
+ID_37CDF050,"Buseyi, Iganga, Uganda",65.0,0,0.4063
+ID_BF308F64,"Nakigo I, Iganga, Uganda",17.0,1,0.5497
+ID_23C954B8,"Matovu, Bugweri, Uganda",8.0,1,0.561
+ID_2CAB42BB,"Matovu, Bugweri, Uganda",33.0,0,0.4242
+ID_28FC36FB,"Nakalama, Iganga, Uganda",74.0,0,0.3827
+ID_E9FB2EE0,"Kayanga, Mitooma, Western Region, Uganda",72.0,1,0.5117
+ID_40E0E560,"Lubaale, Lwemiyaga, Sembabule, Uganda",47.0,1,0.5091
+ID_6390D5E3,"Nakigo I, Iganga, Uganda",50.0,0,0.49
+ID_14816EA6,"Bubago, Kamuli, Uganda",85.0,0,0.3488
+ID_0BA591EF,"Matovu, Bugweri, Uganda",72.0,0,0.3665
+ID_3FE2AD00,"Buseyi, Iganga, Uganda",31.0,1,0.616
+ID_ECE8827F,"Lubaale, Lwemiyaga, Sembabule, Uganda",2.0,1,0.8769
+ID_E8447477,"Bukoteka, Bugweri, Uganda",2.0,1,0.9277
+ID_FC0EEFB3,"Bubago, Kamuli, Uganda",36.0,1,0.6188
+ID_C04F966D,"Nabitovu, Iganga, Uganda",40.0,1,0.5185
+ID_8A1BB4B5,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",4.0,1,0.8159
+ID_8F7535A8,"Buseyi, Iganga, Uganda",1.0,1,0.94
+ID_F0E81248,"Buseyi, Iganga, Uganda",45.0,1,0.6304
+ID_BEE12475,"Bubago, Kamuli, Uganda",1.0,1,0.9512
+ID_3C31D099,"Busowobi Central, Iganga, Uganda",1.0,1,0.9257
+ID_9251B100,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",0.0,1,0.9198
+ID_9B7CB467,"Nakalama, Iganga, Uganda",0.0,1,0.9658
+ID_1361BD75,"Nabitovu, Iganga, Uganda",107.0,0,0.4068
+ID_794D8957,"Buseyi, Iganga, Uganda",0.0,1,0.9326
+ID_DFEC4687,"Nabitovu, Iganga, Uganda",1.0,1,0.9163
+ID_2942441F,"Busowobi Central, Iganga, Uganda",0.0,1,0.9087
+ID_A0D3A8EC,"Busowobi Central, Iganga, Uganda",0.0,1,0.9402
+ID_4B2DB0F9,"Lubaale, Lwemiyaga, Sembabule, Uganda",29.0,0,0.4828
+ID_D84255BD,"Buseyi, Iganga, Uganda",20.0,1,0.6602
+ID_6AAEAE8D,"Buseyi, Iganga, Uganda",2.0,1,0.9485
+ID_85FA5EED,"Nabitovu, Iganga, Uganda",37.0,1,0.6038
+ID_8AEFEADB,"Lubaale, Lwemiyaga, Sembabule, Uganda",1.0,1,0.9557
+ID_019770DF,"Busowobi Central, Iganga, Uganda",0.0,1,0.9599
+ID_993EA802,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",64.0,1,0.5711
+ID_84316E57,"Lubaale, Lwemiyaga, Sembabule, Uganda",0.0,1,0.8925
+ID_B05DFB77,"Matovu, Bugweri, Uganda",0.0,1,0.9496
+ID_8DF97D0F,"Matovu, Bugweri, Uganda",0.0,1,0.9495
+ID_7E9F2BAA,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",92.0,0,0.4921
+ID_68029D80,"Nakigo I, Iganga, Uganda",0.0,1,0.9213
+ID_85B6C676,"Lubaale, Lwemiyaga, Sembabule, Uganda",15.0,1,0.5199
+ID_DF32D72E,"Matovu, Bugweri, Uganda",46.0,1,0.5911
+ID_471C11AC,"Nabitovu, Iganga, Uganda",1.0,1,0.7777
+ID_4C672D7E,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",48.0,1,0.6553
+ID_2B9DF127,"Buseyi, Iganga, Uganda",1.0,1,0.9513
+ID_1F7E202E,"Matovu, Bugweri, Uganda",0.0,1,0.9478
+ID_EEFE9B75,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",0.0,1,0.9268
+ID_D12EA07C,"Busowobi Central, Iganga, Uganda",57.0,0,0.4762
+ID_88FCF4B6,"Nabitovu, Iganga, Uganda",1.0,1,0.9528
+ID_6E5C17E5,"Busowobi Central, Iganga, Uganda",1.0,1,0.9516
+ID_F59245FC,"Bubago, Kamuli, Uganda",1.0,1,0.9601
+ID_0562A431,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",78.0,0,0.4626
+ID_56C774E2,"Buseyi, Iganga, Uganda",2.0,1,0.9653
+ID_C640170D,"Buseyi, Iganga, Uganda",1.0,1,0.9685
+ID_A2C7F38C,"Nakalama, Iganga, Uganda",1.0,1,0.9617
+ID_032EDDF5,"Buseyi, Iganga, Uganda",24.0,1,0.5888
+ID_3DAA458C,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",1.0,1,0.9437
+ID_9435A135,"Busowobi Central, Iganga, Uganda",5.0,1,0.806
+ID_532CCEE8,"Bukoteka, Bugweri, Uganda",0.0,1,0.9381
+ID_AA78D0D0,"Matovu, Bugweri, Uganda",1.0,1,0.917
+ID_02E167CB,"Lubaale, Lwemiyaga, Sembabule, Uganda",0.0,1,0.8783
+ID_B366A33F,"Nabitovu, Iganga, Uganda",2.0,1,0.9553
+ID_3C0F4D77,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",2.0,1,0.8746
+ID_96239BA8,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",0.0,1,0.8759
+ID_AF250671,"Lubaale, Lwemiyaga, Sembabule, Uganda",1.0,1,0.92
+ID_7FA74CD1,"Lubaale, Lwemiyaga, Sembabule, Uganda",0.0,1,0.9367
+ID_7FF7F248,"Nakalama, Iganga, Uganda",50.0,0,0.4418
+ID_F128076E,"Nakalama, Iganga, Uganda",0.0,1,0.9594
+ID_F6CE2E6C,"Bubago, Kamuli, Uganda",3.0,1,0.9226
+ID_CD783113,"Buseyi, Iganga, Uganda",1.0,1,0.9644
+ID_401F6ED7,"Nabitovu, Iganga, Uganda",1.0,1,0.9281
+ID_051CB1D1,"Buseyi, Iganga, Uganda",0.0,1,0.9372
+ID_4E257780,"Busowobi Central, Iganga, Uganda",99.0,0,0.2899
+ID_32418073,"Kayanga, Mitooma, Western Region, Uganda",1.0,1,0.9043
+ID_D45A4EFA,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",94.0,0,0.4364
+ID_962FAE12,"Busowobi Central, Iganga, Uganda",27.0,1,0.5006
+ID_6926B74B,"Matovu, Bugweri, Uganda",0.0,1,0.9363
+ID_874FD745,"Nakigo I, Iganga, Uganda",8.0,1,0.7008
+ID_FE70B6E0,"Buseyi, Iganga, Uganda",95.0,0,0.3105
+ID_8F1B3020,"Nabitovu, Iganga, Uganda",79.0,0,0.2778
+ID_BE933B4B,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",1.0,1,0.8425
+ID_1D341F7C,"Bubago, Kamuli, Uganda",0.0,1,0.9488
+ID_5F4441FC,"Lubaale, Lwemiyaga, Sembabule, Uganda",17.0,1,0.5165
+ID_877F9101,"Buseyi, Iganga, Uganda",0.0,1,0.9454
+ID_4B0D8A92,"Bubago, Kamuli, Uganda",30.0,1,0.5804
+ID_E8F4B53D,"Bubago, Kamuli, Uganda",4.0,1,0.8582
+ID_3ADC768C,"Bukoteka, Bugweri, Uganda",73.0,0,0.3738
+ID_90EA271F,"Busowobi Central, Iganga, Uganda",2.0,1,0.9506
+ID_5537F205,"Lubaale, Lwemiyaga, Sembabule, Uganda",20.0,1,0.6075
+ID_0772B55B,"Bubago, Kamuli, Uganda",66.0,1,0.5152
+ID_76953BF3,"Nakalama, Iganga, Uganda",38.0,1,0.6131
+ID_DB7EA21E,"Buseyi, Iganga, Uganda",65.0,0,0.4576
+ID_371647D8,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",58.0,1,0.5723
+ID_719B8D99,"Nabitovu, Iganga, Uganda",61.0,0,0.4274
+ID_A9C9D49D,"Bubago, Kamuli, Uganda",80.0,0,0.4281
+ID_199BF069,"Buseyi, Iganga, Uganda",45.0,1,0.7107
+ID_72A59036,"Lubaale, Lwemiyaga, Sembabule, Uganda",75.0,0,0.4169
+ID_4B36C7FA,"Kayanga, Mitooma, Western Region, Uganda",2.0,1,0.9263
+ID_70F36923,"Lubaale, Lwemiyaga, Sembabule, Uganda",76.0,0,0.3386
+ID_3F5AD800,"Nakigo I, Iganga, Uganda",63.0,0,0.4574
+ID_6C598A9B,"Matovu, Bugweri, Uganda",82.0,0,0.2685
+ID_7E71F6C6,"Buseyi, Iganga, Uganda",45.0,0,0.4317
+ID_EB7B1BD7,"Busowobi Central, Iganga, Uganda",1.0,1,0.9123
+ID_B8433149,"Kayanga, Mitooma, Western Region, Uganda",38.0,1,0.6598
+ID_65400720,"Buseyi, Iganga, Uganda",45.0,1,0.5013
+ID_F7F14A13,"Bukoteka, Bugweri, Uganda",0.0,1,0.9075
+ID_46F83BA8,"Busowobi Central, Iganga, Uganda",84.0,0,0.3937
+ID_61AAA409,"Matovu, Bugweri, Uganda",1.0,1,0.9515
+ID_4B3075F5,"Buseyi, Iganga, Uganda",0.0,1,0.9404
+ID_6E2E13F5,"Matovu, Bugweri, Uganda",15.0,1,0.5564
+ID_EE74BE9C,"Nabitovu, Iganga, Uganda",78.0,0,0.2947
+ID_2F932C81,"Buseyi, Iganga, Uganda",1.0,1,0.8953
+ID_B7A07307,"Kayanga, Mitooma, Western Region, Uganda",82.0,0,0.4754
+ID_3A6CEA33,"Nabitovu, Iganga, Uganda",3.0,1,0.9594
+ID_26D068A6,"Lubaale, Lwemiyaga, Sembabule, Uganda",0.0,1,0.9127
+ID_62D6E61B,"Nakalama, Iganga, Uganda",0.0,1,0.9444
+ID_8333AF2A,"Nabitovu, Iganga, Uganda",1.0,1,0.9538
+ID_EF55E066,"Busowobi Central, Iganga, Uganda",75.0,0,0.3861
+ID_E46278DA,"Nakalama, Iganga, Uganda",1.0,1,0.949
+ID_5567010E,"Nabitovu, Iganga, Uganda",0.0,1,0.939
+ID_682474AC,"Lubaale, Lwemiyaga, Sembabule, Uganda",1.0,1,0.9445
+ID_F97320F6,"Nabitovu, Iganga, Uganda",1.0,1,0.8941
+ID_1C986462,"Busowobi Central, Iganga, Uganda",1.0,1,0.8934
+ID_27318359,"Busowobi Central, Iganga, Uganda",2.0,1,0.9356
+ID_222270DC,"Nabitovu, Iganga, Uganda",0.0,1,0.9388
+ID_52DEE93A,"Lubaale, Lwemiyaga, Sembabule, Uganda",77.0,1,0.5589
+ID_5FBD00D7,"Kayanga, Mitooma, Western Region, Uganda",22.0,1,0.5573
+ID_9C9B5558,"Busowobi Central, Iganga, Uganda",0.0,1,0.9098
+ID_532A51AC,"Kayanga, Mitooma, Western Region, Uganda",40.0,1,0.6493
+ID_97B1AD5B,"Buseyi, Iganga, Uganda",90.0,0,0.4393
+ID_056ADE94,"Bubago, Kamuli, Uganda",62.0,0,0.4619
+ID_FBAA0AD5,"Bubago, Kamuli, Uganda",58.0,1,0.5793
+ID_2361B215,"Busowobi Central, Iganga, Uganda",4.0,1,0.886
+ID_AE60B971,"Busowobi Central, Iganga, Uganda",45.0,1,0.6199
+ID_0DA0353F,"Busowobi Central, Iganga, Uganda",1.0,1,0.9284
+ID_5C28F7B4,"Bukoteka, Bugweri, Uganda",1.0,1,0.8227
+ID_9E57007E,"Bubago, Kamuli, Uganda",1.0,1,0.9465
+ID_B5E06820,"Kayanga, Mitooma, Western Region, Uganda",55.0,1,0.6041
+ID_70A6F678,"Buseyi, Iganga, Uganda",20.0,1,0.5356
+ID_3EEFB9A3,"Nabitovu, Iganga, Uganda",3.0,1,0.9439
+ID_E1AF8A93,"Nakigo I, Iganga, Uganda",2.0,1,0.9597
+ID_7EB7C52F,"Busowobi Central, Iganga, Uganda",90.0,0,0.2912
+ID_5725278D,"Lubaale, Lwemiyaga, Sembabule, Uganda",7.0,1,0.6812
+ID_A684C083,"Buseyi, Iganga, Uganda",2.0,1,0.9612
+ID_CFF6D4D0,"Busowobi Central, Iganga, Uganda",84.0,0,0.476
+ID_EA510978,"Matovu, Bugweri, Uganda",2.0,1,0.9518
+ID_109BC4B4,"Buseyi, Iganga, Uganda",0.0,1,0.9741
+ID_B841EDCE,"Nakigo I, Iganga, Uganda",20.0,1,0.5282
+ID_990D7AA6,"Busowobi Central, Iganga, Uganda",0.0,1,0.9511
+ID_D38EE3ED,"Buseyi, Iganga, Uganda",5.0,1,0.8753
+ID_FBA0B573,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",44.0,0,0.4931
+ID_13B4C990,"Nabitovu, Iganga, Uganda",31.0,0,0.4481
+ID_9CAB28AC,"Buseyi, Iganga, Uganda",4.0,1,0.9048
+ID_123A6C18,"Bubago, Kamuli, Uganda",0.0,1,0.9271
+ID_93C780E9,"Bukoteka, Bugweri, Uganda",3.0,1,0.9561
+ID_18B398CF,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",2.0,1,0.9093
+ID_F41DBBC5,"Busowobi Central, Iganga, Uganda",0.0,1,0.8937
+ID_A6E2BDB2,"Matovu, Bugweri, Uganda",1.0,1,0.9133
+ID_1746BF7E,"Nabitovu, Iganga, Uganda",2.0,1,0.9207
+ID_9EEC3A93,"Bubago, Kamuli, Uganda",1.0,1,0.9409
+ID_1E192E61,"Lubaale, Lwemiyaga, Sembabule, Uganda",40.0,1,0.6092
+ID_5AC55F7F,"Bubago, Kamuli, Uganda",3.0,1,0.9563
+ID_9D362AC5,"Lubaale, Lwemiyaga, Sembabule, Uganda",25.0,1,0.6296
+ID_1275E770,"Nabitovu, Iganga, Uganda",0.0,1,0.9192
+ID_F43E568D,"Nabitovu, Iganga, Uganda",1.0,1,0.9517
+ID_E7DB224A,"Busowobi Central, Iganga, Uganda",1.0,1,0.9539
+ID_713D4B6F,"Busowobi Central, Iganga, Uganda",0.0,1,0.9587
+ID_42C9E95A,"Kayanga, Mitooma, Western Region, Uganda",0.0,1,0.942
+ID_14555504,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",2.0,1,0.9063
+ID_FAB43532,"Nabitovu, Iganga, Uganda",2.0,1,0.941
+ID_9A78E971,"Buseyi, Iganga, Uganda",69.0,0,0.3507
+ID_948A28A2,"Busowobi Central, Iganga, Uganda",2.0,1,0.9418
+ID_5BCEC81D,"Kayanga, Mitooma, Western Region, Uganda",3.0,1,0.881
+ID_FF8E2666,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",2.0,1,0.9255
+ID_4B87620A,"Matovu, Bugweri, Uganda",64.0,0,0.4661
+ID_0E1B50C7,"Buseyi, Iganga, Uganda",0.0,1,0.9623
+ID_773026A8,"Nakigo I, Iganga, Uganda",90.0,0,0.4497
+ID_786C9CA9,"Nabitovu, Iganga, Uganda",82.0,0,0.4719
+ID_9A4B8C5D,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",1.0,1,0.8876
+ID_49927622,"Matovu, Bugweri, Uganda",104.0,1,0.5317
+ID_87280DBC,"Nabitovu, Iganga, Uganda",0.0,1,0.9113
+ID_1AA72786,"Busowobi Central, Iganga, Uganda",70.0,0,0.3507
+ID_B9B800E4,"Busowobi Central, Iganga, Uganda",0.0,1,0.906
+ID_F5E9FDA7,"Buseyi, Iganga, Uganda",0.0,1,0.9691
+ID_00C07212,"Nakigo I, Iganga, Uganda",53.0,0,0.3948
+ID_7192AC47,"Lubaale, Lwemiyaga, Sembabule, Uganda",19.0,1,0.5095
+ID_840B6CE1,"Nabitovu, Iganga, Uganda",3.0,1,0.9523
+ID_7A33DEB0,"Buseyi, Iganga, Uganda",85.0,0,0.3723
+ID_9342D705,"Nakalama, Iganga, Uganda",0.0,1,0.9453
+ID_8911C6F3,"Nakigo I, Iganga, Uganda",18.0,1,0.5628
+ID_01EE4352,"Buseyi, Iganga, Uganda",31.0,0,0.487
+ID_392ED006,"Buseyi, Iganga, Uganda",48.0,0,0.3082
+ID_7D020A3E,"Nakigo I, Iganga, Uganda",2.0,1,0.9524
+ID_2D47B733,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",31.0,1,0.7641
+ID_E09C36B0,"Matovu, Bugweri, Uganda",67.0,0,0.4457
+ID_5AAD02C3,"Lubaale, Lwemiyaga, Sembabule, Uganda",1.0,1,0.905
+ID_544FBFA3,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",1.0,1,0.9371
+ID_78523CE4,"Busowobi Central, Iganga, Uganda",2.0,1,0.9306
+ID_2C0D9992,"Bubago, Kamuli, Uganda",3.0,1,0.9366
+ID_1D19FEA3,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",79.0,1,0.5214
+ID_C0A344A2,"Bubago, Kamuli, Uganda",15.0,0,0.4001
+ID_BB944785,"Kayanga, Mitooma, Western Region, Uganda",1.0,1,0.891
+ID_8570E515,"Bubago, Kamuli, Uganda",72.0,0,0.4688
+ID_63F6942D,"Buseyi, Iganga, Uganda",72.0,0,0.3377
+ID_47DBCF7F,"Lubaale, Lwemiyaga, Sembabule, Uganda",0.0,1,0.9185
+ID_936F5D06,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",40.0,1,0.536
+ID_7DEFA08D,"Buseyi, Iganga, Uganda",0.0,1,0.9584
+ID_0C58A90D,"Buseyi, Iganga, Uganda",1.0,1,0.9663
+ID_DC0FBDBA,"Buseyi, Iganga, Uganda",88.0,0,0.3621
+ID_81632C01,"Busowobi Central, Iganga, Uganda",76.0,0,0.2535
+ID_FAD9AB1A,"Nabitovu, Iganga, Uganda",77.0,0,0.3126
+ID_091374DA,"Lubaale, Lwemiyaga, Sembabule, Uganda",0.0,1,0.9107
+ID_C304B191,"Buseyi, Iganga, Uganda",84.0,0,0.315
+ID_8FA929D9,"Bukoteka, Bugweri, Uganda",0.0,1,0.9458
+ID_41F626A9,"Nabitovu, Iganga, Uganda",18.0,0,0.4635
+ID_F2CDE152,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",1.0,1,0.91
+ID_9939F007,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",82.0,1,0.531
+ID_91EF5C97,"Busowobi Central, Iganga, Uganda",74.0,0,0.3282
+ID_4E899BF0,"Nabitovu, Iganga, Uganda",35.0,0,0.4812
+ID_C934BA5F,"Nabitovu, Iganga, Uganda",3.0,1,0.9438
+ID_15900459,"Lubaale, Lwemiyaga, Sembabule, Uganda",0.0,1,0.9555
+ID_5B3B35D8,"Buseyi, Iganga, Uganda",0.0,1,0.9231
+ID_B8111312,"Nabitovu, Iganga, Uganda",2.0,1,0.9195
+ID_3B0EFBAB,"Nabitovu, Iganga, Uganda",36.0,0,0.3659
+ID_D7816F53,"Nakalama, Iganga, Uganda",45.0,0,0.4226
+ID_C4FA9A63,"Nakalama, Iganga, Uganda",38.0,1,0.5174
+ID_689E3F3C,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",0.0,1,0.8756
+ID_CA06AE89,"Nakigo I, Iganga, Uganda",96.0,0,0.3549
+ID_B2C94A50,"Bubago, Kamuli, Uganda",36.0,1,0.6648
+ID_21E01D6F,"Bukoteka, Bugweri, Uganda",72.0,0,0.2556
+ID_5A2EA94E,"Matovu, Bugweri, Uganda",4.0,1,0.8823
+ID_7F5CD946,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",59.0,1,0.5432
+ID_8B0BBB9A,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",33.0,1,0.5948
+ID_BA99B0DF,"Busowobi Central, Iganga, Uganda",85.0,0,0.3289
+ID_F408FBA7,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",72.0,0,0.4903
+ID_AF0F2F12,"Nakalama, Iganga, Uganda",75.0,0,0.3629
+ID_1870213C,"Busowobi Central, Iganga, Uganda",20.0,1,0.5043
+ID_2874319C,"Busowobi Central, Iganga, Uganda",25.0,0,0.4963
+ID_2755AA0D,"Nabitovu, Iganga, Uganda",50.0,1,0.5856
+ID_3CFB1830,"Busowobi Central, Iganga, Uganda",97.0,0,0.4116
+ID_CE98E9D2,"Lubaale, Lwemiyaga, Sembabule, Uganda",0.0,1,0.9239
+ID_7C5BF1F8,"Busowobi Central, Iganga, Uganda",45.0,1,0.5341
+ID_49686BE8,"Busowobi Central, Iganga, Uganda",0.0,1,0.9391
+ID_B49D4FD7,"Nakalama, Iganga, Uganda",0.0,1,0.9476
+ID_65E962DA,"Nabitovu, Iganga, Uganda",1.0,1,0.9272
+ID_0CE994FA,"Bukoteka, Bugweri, Uganda",1.0,1,0.9211
+ID_EABB3781,"Busowobi Central, Iganga, Uganda",80.0,0,0.4129
+ID_0CF208A1,"Lubaale, Lwemiyaga, Sembabule, Uganda",80.0,0,0.3158
+ID_6FDB0FE5,"Nabitovu, Iganga, Uganda",0.0,1,0.9434
+ID_1654D304,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",0.0,1,0.8874
+ID_E21149F8,"Lubaale, Lwemiyaga, Sembabule, Uganda",0.0,1,0.8938
+ID_472E6965,"Lubaale, Lwemiyaga, Sembabule, Uganda",75.0,0,0.4307
+ID_EE3D2F76,"Busowobi Central, Iganga, Uganda",0.0,1,0.934
+ID_E2FB9F7C,"Kayanga, Mitooma, Western Region, Uganda",2.0,1,0.9225
+ID_81E96BF3,"Lubaale, Lwemiyaga, Sembabule, Uganda",75.0,0,0.3087
+ID_B1BB9AEA,"Nabitovu, Iganga, Uganda",35.0,1,0.5576
+ID_D0FB9038,"Buseyi, Iganga, Uganda",74.0,0,0.2127
+ID_9B37F983,"Busowobi Central, Iganga, Uganda",2.0,1,0.8995
+ID_F3D0FD01,"Buseyi, Iganga, Uganda",0.0,1,0.9623
+ID_1DE98600,"Buseyi, Iganga, Uganda",76.0,0,0.3481
+ID_6D8EA30A,"Matovu, Bugweri, Uganda",3.0,1,0.8575
+ID_30C55FE3,"Buseyi, Iganga, Uganda",82.0,0,0.2502
+ID_E17E370A,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",2.0,1,0.8848
+ID_2C45D8AB,"Kayanga, Mitooma, Western Region, Uganda",0.0,1,0.921
+ID_33082C3E,"Bukoteka, Bugweri, Uganda",0.0,1,0.9289
+ID_B1B3A6F0,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",4.0,1,0.8388
+ID_44FA87BB,"Kayanga, Mitooma, Western Region, Uganda",0.0,1,0.9522
+ID_E6B1C982,"Bubago, Kamuli, Uganda",0.0,1,0.9508
+ID_76BABA2F,"Nakigo I, Iganga, Uganda",0.0,1,0.9546
+ID_A53937E5,"Buseyi, Iganga, Uganda",0.0,1,0.9222
+ID_3422A1CA,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",29.0,1,0.5952
+ID_56D6B46F,"Busowobi Central, Iganga, Uganda",1.0,1,0.9485
+ID_D35FCDC2,"Nabitovu, Iganga, Uganda",5.0,1,0.873
+ID_11DC963B,"Nabitovu, Iganga, Uganda",0.0,1,0.9617
+ID_F9664879,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",1.0,1,0.9413
+ID_0299D0E8,"Buseyi, Iganga, Uganda",0.0,1,0.9228
+ID_BFCFB4B3,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",1.0,1,0.9273
+ID_CDADA7CA,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",77.0,0,0.3957
+ID_2E63E38C,"Nakigo I, Iganga, Uganda",76.0,0,0.2569
+ID_5188D2A4,"Buseyi, Iganga, Uganda",0.0,1,0.9255
+ID_97CF6588,"Nabitovu, Iganga, Uganda",0.0,1,0.9549
+ID_E1F7EB72,"Nabitovu, Iganga, Uganda",37.0,1,0.5354
+ID_737BBF10,"Matovu, Bugweri, Uganda",48.0,1,0.547
+ID_4CFAC288,"Kayanga, Mitooma, Western Region, Uganda",63.0,0,0.3899
+ID_B8A06CE5,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",0.0,1,0.9025
+ID_26F5D73F,"Busowobi Central, Iganga, Uganda",39.0,0,0.41
+ID_7B1FF645,"Nabitovu, Iganga, Uganda",2.0,1,0.9609
+ID_2EC547B4,"Busowobi Central, Iganga, Uganda",31.0,1,0.5937
+ID_D24ACDA6,"Buseyi, Iganga, Uganda",1.0,1,0.9537
+ID_F1B7203B,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",83.0,0,0.3671
+ID_7FAC693D,"Lubaale, Lwemiyaga, Sembabule, Uganda",0.0,1,0.9224
+ID_E591B3CD,"Buseyi, Iganga, Uganda",80.0,0,0.2087
+ID_AAE6FAD1,"Matovu, Bugweri, Uganda",0.0,1,0.9169
+ID_AA649819,"Nabitovu, Iganga, Uganda",2.0,1,0.9198
+ID_9EC112E0,"Buseyi, Iganga, Uganda",0.0,1,0.9521
+ID_F41271B0,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",2.0,1,0.8919
+ID_5091E3FA,"Lubaale, Lwemiyaga, Sembabule, Uganda",40.0,1,0.7659
+ID_54B881C5,"Nabitovu, Iganga, Uganda",0.0,1,0.9492
+ID_F544D34A,"Bubago, Kamuli, Uganda",64.0,0,0.1795
+ID_42078A4F,"Buseyi, Iganga, Uganda",3.0,1,0.9554
+ID_3206C9FE,"Nakalama, Iganga, Uganda",47.0,1,0.6397
+ID_B3D6AE03,"Nabitovu, Iganga, Uganda",2.0,1,0.876
+ID_882B591B,"Busowobi Central, Iganga, Uganda",0.0,1,0.9442
+ID_AAD80969,"Buseyi, Iganga, Uganda",73.0,0,0.2946
+ID_0E971FAE,"Bubago, Kamuli, Uganda",91.0,0,0.281
+ID_C6D1DF0F,"Nakigo I, Iganga, Uganda",77.0,0,0.2248
+ID_28DBEBF9,"Nakalama, Iganga, Uganda",69.0,0,0.2302
+ID_076A5F43,"Bukoteka, Bugweri, Uganda",40.0,0,0.3287
+ID_36C8AF99,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",2.0,1,0.8514
+ID_64EF7896,"Lubaale, Lwemiyaga, Sembabule, Uganda",74.0,0,0.2782
+ID_2AC9E359,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",0.0,1,0.9381
+ID_F614A63A,"Busowobi Central, Iganga, Uganda",42.0,0,0.4902
+ID_563DBABA,"Buseyi, Iganga, Uganda",0.0,1,0.9545
+ID_EB1FA3B5,"Busowobi Central, Iganga, Uganda",91.0,0,0.2396
+ID_9A01F83E,"Nabitovu, Iganga, Uganda",0.0,1,0.9311
+ID_A74C59C8,"Lubaale, Lwemiyaga, Sembabule, Uganda",35.0,1,0.6139
+ID_DD58175D,"Matovu, Bugweri, Uganda",26.0,0,0.4497
+ID_382F9997,"Busowobi Central, Iganga, Uganda",0.0,1,0.9268
+ID_35848939,"Nabitovu, Iganga, Uganda",44.0,0,0.4445
+ID_E9B2D588,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",71.0,0,0.3776
+ID_B03843C1,"Bubago, Kamuli, Uganda",1.0,1,0.945
+ID_303B4B7F,"Lubaale, Lwemiyaga, Sembabule, Uganda",0.0,1,0.8862
+ID_099199E9,"Nabitovu, Iganga, Uganda",75.0,0,0.2597
+ID_DC87A899,"Nakalama, Iganga, Uganda",75.0,0,0.3038
+ID_79378933,"Lubaale, Lwemiyaga, Sembabule, Uganda",48.0,0,0.4868
+ID_41F3F0DB,"Buseyi, Iganga, Uganda",0.0,1,0.911
+ID_968D52A6,"Nakigo I, Iganga, Uganda",49.0,1,0.5246
+ID_CAB0FF2A,"Buseyi, Iganga, Uganda",75.0,0,0.222
+ID_DCEF8419,"Busowobi Central, Iganga, Uganda",81.0,0,0.2247
+ID_CE63260A,"Kayanga, Mitooma, Western Region, Uganda",60.0,0,0.4936
+ID_DE436165,"Buseyi, Iganga, Uganda",0.0,1,0.9282
+ID_E608D60B,"Buseyi, Iganga, Uganda",80.0,0,0.2603
+ID_E8E1FBD7,"Busowobi Central, Iganga, Uganda",0.0,1,0.9143
+ID_1E498B57,"Bukoteka, Bugweri, Uganda",81.0,0,0.2573
+ID_B451EEA7,"Busowobi Central, Iganga, Uganda",1.0,1,0.9492
+ID_7377A417,"Busowobi Central, Iganga, Uganda",19.0,1,0.6505
+ID_EBCDB127,"Lubaale, Lwemiyaga, Sembabule, Uganda",0.0,1,0.9193
+ID_B1B6D17D,"Bubago, Kamuli, Uganda",35.0,1,0.6524
+ID_463ACCCC,"Lubaale, Lwemiyaga, Sembabule, Uganda",73.0,0,0.3295
+ID_4B6C020F,"Nabitovu, Iganga, Uganda",0.0,1,0.9364
+ID_50DE2099,"Busowobi Central, Iganga, Uganda",42.0,1,0.512
+ID_BF9E62F4,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",0.0,1,0.8939
+ID_302B988D,"Buseyi, Iganga, Uganda",30.0,1,0.6242
+ID_6D313E5B,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",0.0,1,0.9026
+ID_F6EA2C0C,"Nabitovu, Iganga, Uganda",2.0,1,0.929
+ID_B754479B,"Buseyi, Iganga, Uganda",38.0,0,0.4824
+ID_49D7DA98,"Bukoteka, Bugweri, Uganda",91.0,0,0.4016
+ID_FA11B039,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",77.0,0,0.3211
+ID_A94E4ABD,"Lubaale, Lwemiyaga, Sembabule, Uganda",9.0,1,0.5943
+ID_89069D96,"Lubaale, Lwemiyaga, Sembabule, Uganda",76.0,0,0.3951
+ID_3BE6B468,"Nakalama, Iganga, Uganda",0.0,1,0.8785
+ID_F21D2629,"Bubago, Kamuli, Uganda",0.0,1,0.9387
+ID_9DFD825B,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",90.0,0,0.3812
+ID_987CE5E3,"Bubago, Kamuli, Uganda",80.0,0,0.3175
+ID_C21041C9,"Buseyi, Iganga, Uganda",0.0,1,0.9468
+ID_F8E7863F,"Lubaale, Lwemiyaga, Sembabule, Uganda",84.0,0,0.4137
+ID_3085B625,"Bukoteka, Bugweri, Uganda",0.0,1,0.9579
+ID_91A23E88,"Buseyi, Iganga, Uganda",4.0,1,0.8881
+ID_3FCC2A69,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",3.0,1,0.8749
+ID_A873FF56,"Bubago, Kamuli, Uganda",1.0,1,0.933
+ID_EEC09DEC,"Busowobi Central, Iganga, Uganda",0.0,1,0.9536
+ID_09CE5707,"Nabitovu, Iganga, Uganda",0.0,1,0.9175
+ID_3CFCFF9A,"Buseyi, Iganga, Uganda",2.0,1,0.9484
+ID_B2346D84,"Busowobi Central, Iganga, Uganda",0.0,1,0.9264
+ID_09C6FE91,"Busowobi Central, Iganga, Uganda",3.0,1,0.9514
+ID_94B070D2,"Busowobi Central, Iganga, Uganda",28.0,1,0.5067
+ID_9FA29A95,"Buseyi, Iganga, Uganda",33.0,0,0.4983
+ID_F1090F03,"Kayanga, Mitooma, Western Region, Uganda",0.0,1,0.9149
+ID_99156C00,"Matovu, Bugweri, Uganda",1.0,1,0.9098
+ID_8BA9045C,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",1.0,1,0.9456
+ID_CDA60986,"Busowobi Central, Iganga, Uganda",77.0,0,0.2347
+ID_AAB574B6,"Buseyi, Iganga, Uganda",1.0,1,0.9487
+ID_7A1B5366,"Lubaale, Lwemiyaga, Sembabule, Uganda",1.0,1,0.9088
+ID_8D5815FA,"Nabitovu, Iganga, Uganda",21.0,0,0.3578
+ID_8BEFF27C,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",0.0,1,0.9303
+ID_CBD940F9,"Busowobi Central, Iganga, Uganda",2.0,1,0.9216
+ID_58F1C5F5,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",3.0,1,0.8398
+ID_F8E7705D,"Nabitovu, Iganga, Uganda",53.0,1,0.5001
+ID_7E02C17F,"Kayanga, Mitooma, Western Region, Uganda",2.0,1,0.9192
+ID_B8346107,"Matovu, Bugweri, Uganda",87.0,0,0.2873
+ID_3BA5F88C,"Busowobi Central, Iganga, Uganda",1.0,1,0.9432
+ID_46928C1A,"Nakalama, Iganga, Uganda",0.0,1,0.9054
+ID_45094378,"Nakalama, Iganga, Uganda",2.0,1,0.8658
+ID_F3BDB14E,"Kayanga, Mitooma, Western Region, Uganda",96.0,1,0.6369
+ID_8C7E82F8,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",4.0,1,0.735
+ID_356EBF60,"Busowobi Central, Iganga, Uganda",0.0,1,0.9583
+ID_DACBBD85,"Nakalama, Iganga, Uganda",63.0,0,0.3122
+ID_BFE0234F,"Lubaale, Lwemiyaga, Sembabule, Uganda",2.0,1,0.9029
+ID_EB18A321,"Busowobi Central, Iganga, Uganda",66.0,0,0.2906
+ID_A6D702B7,"Bubago, Kamuli, Uganda",2.0,1,0.9531
+ID_04DD0D77,"Kayanga, Mitooma, Western Region, Uganda",9.0,0,0.4813
+ID_BB01F488,"Lubaale, Lwemiyaga, Sembabule, Uganda",78.0,0,0.304
+ID_AECECAA4,"Busowobi Central, Iganga, Uganda",7.0,1,0.5198
+ID_2319E085,"Nabitovu, Iganga, Uganda",0.0,1,0.9463
+ID_6DD27B4F,"Lubaale, Lwemiyaga, Sembabule, Uganda",0.0,1,0.8953
+ID_77C92125,"Kayanga, Mitooma, Western Region, Uganda",0.0,1,0.9236
+ID_E9985D15,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",45.0,1,0.5543
+ID_229F1917,"Nabitovu, Iganga, Uganda",0.0,1,0.9335
+ID_7AE3CAC6,"Buseyi, Iganga, Uganda",0.0,1,0.9624
+ID_25F697A3,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",0.0,1,0.8426
+ID_A571168B,"Busowobi Central, Iganga, Uganda",0.0,1,0.8993
+ID_B2DA3DCC,"Buseyi, Iganga, Uganda",105.0,0,0.2955
+ID_754FBABE,"Buseyi, Iganga, Uganda",2.0,1,0.9508
+ID_5032173B,"Bubago, Kamuli, Uganda",6.0,1,0.6043
+ID_F8CF01E9,"Busowobi Central, Iganga, Uganda",4.0,1,0.8888
+ID_77AD88EC,"Matovu, Bugweri, Uganda",1.0,1,0.9415
+ID_C59E900F,"Nakalama, Iganga, Uganda",42.0,0,0.4945
+ID_618B9562,"Lubaale, Lwemiyaga, Sembabule, Uganda",0.0,1,0.8934
+ID_46524AA7,"Lubaale, Lwemiyaga, Sembabule, Uganda",46.0,1,0.6123
+ID_DBED9C34,"Lubaale, Lwemiyaga, Sembabule, Uganda",1.0,1,0.8986
+ID_E2F592AB,"Lubaale, Lwemiyaga, Sembabule, Uganda",80.0,0,0.3748
+ID_13763A0A,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",0.0,1,0.9255
+ID_6584C399,"Nabitovu, Iganga, Uganda",0.0,1,0.9352
+ID_027D1FF2,"Nakigo I, Iganga, Uganda",33.0,0,0.4029
+ID_7CFBC22D,"Matovu, Bugweri, Uganda",0.0,1,0.9049
+ID_C06834DA,"Matovu, Bugweri, Uganda",15.0,0,0.3939
+ID_FE0FF944,"Buseyi, Iganga, Uganda",6.0,1,0.7245
+ID_7FCD47D2,"Buseyi, Iganga, Uganda",0.0,1,0.9379
+ID_BBF62A0C,"Busowobi Central, Iganga, Uganda",2.0,1,0.9022
+ID_E906B3CB,"Nabitovu, Iganga, Uganda",0.0,1,0.8998
+ID_285B477A,"Buseyi, Iganga, Uganda",0.0,1,0.9258
+ID_16485879,"Nabitovu, Iganga, Uganda",0.0,1,0.9153
+ID_675FC7FA,"Bubago, Kamuli, Uganda",0.0,1,0.94
+ID_DE9EE061,"Buseyi, Iganga, Uganda",0.0,1,0.9474
+ID_FA196174,"Busowobi Central, Iganga, Uganda",0.0,1,0.9497
+ID_0BB3B2EB,"Nakalama, Iganga, Uganda",3.0,1,0.8173
+ID_AD37D05E,"Matovu, Bugweri, Uganda",0.0,1,0.9282
+ID_54C88E9E,"Lubaale, Lwemiyaga, Sembabule, Uganda",47.0,0,0.4995
+ID_3F138D6C,"Nakigo I, Iganga, Uganda",50.0,0,0.4125
+ID_88CAE640,"Busowobi Central, Iganga, Uganda",59.0,0,0.3941
+ID_96774B0A,"Buseyi, Iganga, Uganda",70.0,0,0.3693
+ID_5F993DC3,"Matovu, Bugweri, Uganda",1.0,1,0.9347
+ID_2966F18D,"Matovu, Bugweri, Uganda",7.0,1,0.6828
+ID_A77318D0,"Kayanga, Mitooma, Western Region, Uganda",4.0,1,0.8069
+ID_1C8C238A,"Buseyi, Iganga, Uganda",0.0,1,0.9429
+ID_EAF569D4,"Matovu, Bugweri, Uganda",100.0,0,0.3534
+ID_1021C45E,"Busowobi Central, Iganga, Uganda",36.0,1,0.5565
+ID_CB5F44E3,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",63.0,0,0.3884
+ID_F938B1E1,"Buseyi, Iganga, Uganda",43.0,1,0.6801
+ID_813F55CD,"Buseyi, Iganga, Uganda",83.0,0,0.2127
+ID_3EC7D5AE,"Nakalama, Iganga, Uganda",0.0,1,0.9411
+ID_71064EC1,"Nakalama, Iganga, Uganda",0.0,1,0.9042
+ID_E920C61F,"Lubaale, Lwemiyaga, Sembabule, Uganda",0.0,1,0.9202
+ID_1154F4ED,"Bubago, Kamuli, Uganda",73.0,0,0.1828
+ID_6D6AD6DD,"Nakigo I, Iganga, Uganda",65.0,0,0.2717
+ID_69B133D7,"Busowobi Central, Iganga, Uganda",85.0,0,0.2637
+ID_226E739C,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",8.0,1,0.5696
+ID_5EB384E7,"Buseyi, Iganga, Uganda",60.0,0,0.4724
+ID_343AF679,"Nakalama, Iganga, Uganda",56.0,0,0.3556
+ID_A66A7B54,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",1.0,1,0.9356
+ID_10686B68,"Lubaale, Lwemiyaga, Sembabule, Uganda",67.0,0,0.2503
+ID_51F0EEF9,"Buseyi, Iganga, Uganda",3.0,1,0.942
+ID_35136830,"Nabitovu, Iganga, Uganda",2.0,1,0.9174
+ID_80F99E06,"Busowobi Central, Iganga, Uganda",39.0,1,0.5401
+ID_F2135D0E,"Buseyi, Iganga, Uganda",4.0,1,0.7985
+ID_86385DE9,"Busowobi Central, Iganga, Uganda",58.0,0,0.429
+ID_2C6A24F5,"Buseyi, Iganga, Uganda",64.0,0,0.2115
+ID_01930656,"Nabitovu, Iganga, Uganda",60.0,0,0.3279
+ID_2045D210,"Buseyi, Iganga, Uganda",3.0,1,0.9107
+ID_3E3FD267,"Matovu, Bugweri, Uganda",67.0,0,0.2793
+ID_439BAA21,"Buseyi, Iganga, Uganda",90.0,0,0.1961
+ID_81F29313,"Buseyi, Iganga, Uganda",17.0,0,0.4168
+ID_82B23887,"Lubaale, Lwemiyaga, Sembabule, Uganda",0.0,1,0.8765
+ID_F248F158,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",0.0,1,0.909
+ID_7834C270,"Lubaale, Lwemiyaga, Sembabule, Uganda",2.0,1,0.9199
+ID_0F39F307,"Lubaale, Lwemiyaga, Sembabule, Uganda",65.0,0,0.3604
+ID_4D357587,"Matovu, Bugweri, Uganda",19.0,0,0.4136
+ID_CB8C7FC0,"Buseyi, Iganga, Uganda",1.0,1,0.9681
+ID_9315CAF0,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",2.0,1,0.9315
+ID_12E68B57,"Lubaale, Lwemiyaga, Sembabule, Uganda",79.0,0,0.3238
+ID_8D8F789D,"Nabitovu, Iganga, Uganda",3.0,1,0.894
+ID_74EADF28,"Bubago, Kamuli, Uganda",0.0,1,0.9315
+ID_536A6DBC,"Nakalama, Iganga, Uganda",0.0,1,0.9415
+ID_3377A8AB,"Buseyi, Iganga, Uganda",0.0,1,0.9229
+ID_498C39A9,"Lubaale, Lwemiyaga, Sembabule, Uganda",1.0,1,0.917
+ID_CA874018,"Nabitovu, Iganga, Uganda",27.0,0,0.3992
+ID_E6D9ABB0,"Bukoteka, Bugweri, Uganda",1.0,1,0.9636
+ID_6A63EA8F,"Nakigo I, Iganga, Uganda",37.0,0,0.4013
+ID_996EAA66,"Buseyi, Iganga, Uganda",0.0,1,0.947
+ID_D6C7F336,"Nabitovu, Iganga, Uganda",3.0,1,0.9245
+ID_0FCFA51D,"Lubaale, Lwemiyaga, Sembabule, Uganda",92.0,0,0.3087
+ID_825BF98C,"Nakigo I, Iganga, Uganda",1.0,1,0.9406
+ID_3918F407,"Kayanga, Mitooma, Western Region, Uganda",2.0,1,0.8595
+ID_DBC37E40,"Nabitovu, Iganga, Uganda",45.0,0,0.4248
+ID_C854A596,"Nabitovu, Iganga, Uganda",3.0,1,0.7784
+ID_716754D3,"Lubaale, Lwemiyaga, Sembabule, Uganda",1.0,1,0.8465
+ID_E312B5F1,"Kayanga, Mitooma, Western Region, Uganda",85.0,0,0.3206
+ID_70C24D73,"Matovu, Bugweri, Uganda",28.0,1,0.5009
+ID_569A1AC9,"Busowobi Central, Iganga, Uganda",0.0,1,0.8592
+ID_707C2916,"Nabitovu, Iganga, Uganda",0.0,1,0.941
+ID_0D93CC80,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",1.0,1,0.9052
+ID_136D179F,"Bukoteka, Bugweri, Uganda",28.0,1,0.561
+ID_FD7104D3,"Lubaale, Lwemiyaga, Sembabule, Uganda",88.0,0,0.2585
+ID_15396813,"Matovu, Bugweri, Uganda",54.0,0,0.3174
+ID_D89FA3F8,"Lubaale, Lwemiyaga, Sembabule, Uganda",15.0,1,0.5999
+ID_E308FE82,"Buseyi, Iganga, Uganda",71.0,0,0.2291
+ID_84CD0003,"Bukoteka, Bugweri, Uganda",0.0,1,0.9401
+ID_5B04ACA0,"Busowobi Central, Iganga, Uganda",0.0,1,0.9519
+ID_D46ACFEB,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",77.0,0,0.3669
+ID_22D9DBCB,"Busowobi Central, Iganga, Uganda",93.0,0,0.2857
+ID_A1A026D9,"Kayanga, Mitooma, Western Region, Uganda",68.0,0,0.3277
+ID_9024FD7B,"Busowobi Central, Iganga, Uganda",0.0,1,0.9155
+ID_B2C93644,"Kayanga, Mitooma, Western Region, Uganda",2.0,1,0.9252
+ID_FB39175E,"Buseyi, Iganga, Uganda",44.0,1,0.5494
+ID_1DB32B9D,"Nabitovu, Iganga, Uganda",12.0,0,0.4045
+ID_90C6A3D0,"Lubaale, Lwemiyaga, Sembabule, Uganda",2.0,1,0.9027
+ID_846D8421,"Lubaale, Lwemiyaga, Sembabule, Uganda",0.0,1,0.8888
+ID_941E8BDE,"Buseyi, Iganga, Uganda",0.0,1,0.9062
+ID_CB5439AA,"Lubaale, Lwemiyaga, Sembabule, Uganda",86.0,0,0.4285
+ID_9F0A3029,"Lubaale, Lwemiyaga, Sembabule, Uganda",34.0,1,0.5827
+ID_6DD0764E,"Lubaale, Lwemiyaga, Sembabule, Uganda",34.0,1,0.6279
+ID_BF079D9B,"Nabitovu, Iganga, Uganda",37.0,0,0.4284
+ID_B5A62F88,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",5.0,1,0.7862
+ID_51E638D8,"Nabitovu, Iganga, Uganda",0.0,1,0.89
+ID_C27F2A95,"Bukoteka, Bugweri, Uganda",32.0,0,0.3998
+ID_810F9EF0,"Matovu, Bugweri, Uganda",45.0,1,0.535
+ID_7FBEF275,"Lubaale, Lwemiyaga, Sembabule, Uganda",1.0,1,0.9109
+ID_609394D9,"Matovu, Bugweri, Uganda",56.0,0,0.2927
+ID_E2EB39B2,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",66.0,1,0.5195
+ID_5BB483C7,"Busowobi Central, Iganga, Uganda",0.0,1,0.9134
+ID_3ACA4301,"Nabitovu, Iganga, Uganda",2.0,1,0.9368
+ID_A791B2D6,"Buseyi, Iganga, Uganda",26.0,0,0.3937
+ID_921C784B,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",18.0,1,0.6085
+ID_177D2958,"Matovu, Bugweri, Uganda",59.0,0,0.3074
+ID_D35A3A4F,"Nakalama, Iganga, Uganda",0.0,1,0.9244
+ID_072F6799,"Bubago, Kamuli, Uganda",0.0,1,0.9377
+ID_1D00052B,"Buseyi, Iganga, Uganda",0.0,1,0.9406
+ID_CCA8BDAB,"Nakigo I, Iganga, Uganda",0.0,1,0.9382
+ID_D0A99844,"Bubago, Kamuli, Uganda",0.0,1,0.9015
+ID_F8009D80,"Busowobi Central, Iganga, Uganda",10.0,1,0.7454
+ID_AFB4934C,"Lubaale, Lwemiyaga, Sembabule, Uganda",80.0,0,0.2606
+ID_C491377E,"Busowobi Central, Iganga, Uganda",68.0,0,0.2036
+ID_B4F9E365,"Lubaale, Lwemiyaga, Sembabule, Uganda",0.0,1,0.9136
+ID_84A6A866,"Lubaale, Lwemiyaga, Sembabule, Uganda",40.0,1,0.6476
+ID_2F1547ED,"Lubaale, Lwemiyaga, Sembabule, Uganda",67.0,0,0.2297
+ID_528E3E1F,"Buseyi, Iganga, Uganda",54.0,0,0.3519
+ID_1B2D8DA3,"Kayanga, Mitooma, Western Region, Uganda",0.0,1,0.917
+ID_4D0BE9CE,"Busowobi Central, Iganga, Uganda",30.0,0,0.4085
+ID_E9456C2F,"Nabitovu, Iganga, Uganda",91.0,0,0.2783
+ID_D46D8868,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",11.0,1,0.6777
+ID_0D076EF3,"Kayanga, Mitooma, Western Region, Uganda",39.0,0,0.3815
+ID_F70D46BF,"Lubaale, Lwemiyaga, Sembabule, Uganda",10.0,1,0.6502
+ID_63788172,"Busowobi Central, Iganga, Uganda",42.0,0,0.35
+ID_84481A28,"Nabitovu, Iganga, Uganda",0.0,1,0.9265
+ID_8B0FD419,"Bubago, Kamuli, Uganda",55.0,0,0.4616
+ID_88FBD9FE,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",0.0,1,0.8787
+ID_AFF92F3B,"Bubago, Kamuli, Uganda",22.0,0,0.3447
+ID_4620C088,"Nabitovu, Iganga, Uganda",74.0,0,0.246
+ID_D416683A,"Buseyi, Iganga, Uganda",38.0,0,0.4175
+ID_951DDB23,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",0.0,1,0.896
+ID_AF3466F9,"Busowobi Central, Iganga, Uganda",26.0,0,0.4884
+ID_0256959F,"Nabitovu, Iganga, Uganda",33.0,1,0.5669
+ID_27EAF684,"Nakalama, Iganga, Uganda",47.0,1,0.5775
+ID_8E1CFC61,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",0.0,1,0.9021
+ID_2F705845,"Lubaale, Lwemiyaga, Sembabule, Uganda",61.0,0,0.3516
+ID_0A870699,"Nabitovu, Iganga, Uganda",1.0,1,0.9413
+ID_CD27AC3C,"Kayanga, Mitooma, Western Region, Uganda",0.0,1,0.9117
+ID_2C9E9B22,"Matovu, Bugweri, Uganda",48.0,0,0.388
+ID_ECEF8B2C,"Nabitovu, Iganga, Uganda",46.0,1,0.5832
+ID_8987366A,"Bukoteka, Bugweri, Uganda",85.0,0,0.2232
+ID_D4F9857F,"Lubaale, Lwemiyaga, Sembabule, Uganda",20.0,1,0.6223
+ID_761512B5,"Matovu, Bugweri, Uganda",68.0,0,0.2705
+ID_61CC884E,"Busowobi Central, Iganga, Uganda",70.0,0,0.1918
+ID_BA5A8386,"Bubago, Kamuli, Uganda",0.0,1,0.9096
+ID_42AD4C93,"Buseyi, Iganga, Uganda",80.0,0,0.2396
+ID_ECF4B640,"Bukoteka, Bugweri, Uganda",12.0,0,0.495
+ID_BBAAC453,"Busowobi Central, Iganga, Uganda",30.0,0,0.3648
+ID_2A52C626,"Buseyi, Iganga, Uganda",25.0,1,0.5064
+ID_2FC523DC,"Lubaale, Lwemiyaga, Sembabule, Uganda",0.0,1,0.9255
+ID_86823F0B,"Kayanga, Mitooma, Western Region, Uganda",94.0,0,0.399
+ID_B8FC1F2F,"Busowobi Central, Iganga, Uganda",34.0,0,0.4338
+ID_E925B66F,"Bubago, Kamuli, Uganda",80.0,0,0.2087
+ID_EA5BFDFC,"Lubaale, Lwemiyaga, Sembabule, Uganda",92.0,0,0.3523
+ID_A8162D4B,"Kayanga, Mitooma, Western Region, Uganda",9.0,1,0.5615
+ID_3A26993B,"Busowobi Central, Iganga, Uganda",38.0,1,0.5458
+ID_4E786A09,"Nabitovu, Iganga, Uganda",64.0,0,0.3087
+ID_24772B21,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",85.0,0,0.488
+ID_A4A2D7C7,"Matovu, Bugweri, Uganda",3.0,1,0.929
+ID_95F38480,"Matovu, Bugweri, Uganda",88.0,0,0.3561
+ID_B5DAA9EB,"Busowobi Central, Iganga, Uganda",47.0,0,0.3983
+ID_B12865A6,"Matovu, Bugweri, Uganda",54.0,0,0.3355
+ID_DE54B4C0,"Nabitovu, Iganga, Uganda",100.0,0,0.1805
+ID_8947AF2C,"Lubaale, Lwemiyaga, Sembabule, Uganda",0.0,1,0.9081
+ID_3F6E9CE1,"Lubaale, Lwemiyaga, Sembabule, Uganda",24.0,1,0.5528
+ID_622D8A31,"Nakalama, Iganga, Uganda",1.0,1,0.9207
+ID_D224B5BE,"Buseyi, Iganga, Uganda",26.0,1,0.596
+ID_134EC5DE,"Busowobi Central, Iganga, Uganda",30.0,1,0.5985
+ID_1C941F23,"Buseyi, Iganga, Uganda",0.0,1,0.9393
+ID_92050DCB,"Nakalama, Iganga, Uganda",34.0,1,0.6824
+ID_F3C39475,"Busowobi Central, Iganga, Uganda",13.0,1,0.6127
+ID_95A802BA,"Busowobi Central, Iganga, Uganda",95.0,0,0.2212
+ID_FB341D39,"Busowobi Central, Iganga, Uganda",3.0,1,0.892
+ID_9871A190,"Bubago, Kamuli, Uganda",92.0,0,0.2241
+ID_86247DBC,"Lubaale, Lwemiyaga, Sembabule, Uganda",28.0,1,0.5664
+ID_FB3C08D5,"Buseyi, Iganga, Uganda",51.0,1,0.5283
+ID_1877818E,"Lubaale, Lwemiyaga, Sembabule, Uganda",20.0,0,0.4792
+ID_91980D61,"Bukoteka, Bugweri, Uganda",50.0,0,0.3568
+ID_459CFCFF,"Buseyi, Iganga, Uganda",27.0,1,0.5091
+ID_52E765DB,"Buseyi, Iganga, Uganda",0.0,1,0.946
+ID_88E7F564,"Matovu, Bugweri, Uganda",1.0,1,0.9025
+ID_23875176,"Nabitovu, Iganga, Uganda",1.0,1,0.9137
+ID_540A7CD2,"Buseyi, Iganga, Uganda",2.0,1,0.9652
+ID_9F62E63D,"Matovu, Bugweri, Uganda",86.0,0,0.152
+ID_167CF914,"Lubaale, Lwemiyaga, Sembabule, Uganda",58.0,0,0.4656
+ID_985AE903,"Nabitovu, Iganga, Uganda",35.0,1,0.5652
+ID_40A1C103,"Buseyi, Iganga, Uganda",48.0,0,0.3095
+ID_B5CD7941,"Nakalama, Iganga, Uganda",0.0,1,0.9141
+ID_E2EE0B60,"Lubaale, Lwemiyaga, Sembabule, Uganda",38.0,0,0.4023
+ID_5BFDAF55,"Lubaale, Lwemiyaga, Sembabule, Uganda",60.0,0,0.3568
+ID_B853DFB5,"Buseyi, Iganga, Uganda",79.0,0,0.1996
+ID_9ACC49DA,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",28.0,1,0.5392
+ID_0E2726F9,"Nabitovu, Iganga, Uganda",73.0,0,0.2404
+ID_178E6372,"Buseyi, Iganga, Uganda",26.0,1,0.5589
+ID_B774E80B,"Nabitovu, Iganga, Uganda",76.0,0,0.2039
+ID_B41C407F,"Lubaale, Lwemiyaga, Sembabule, Uganda",29.0,1,0.6093
+ID_1A16618C,"Nabitovu, Iganga, Uganda",53.0,0,0.424
+ID_7A38355E,"Kayanga, Mitooma, Western Region, Uganda",0.0,1,0.882
+ID_B95E2884,"Lubaale, Lwemiyaga, Sembabule, Uganda",70.0,0,0.2704
+ID_486C0198,"Bukoteka, Bugweri, Uganda",35.0,0,0.3684
+ID_DC8E3C88,"Nakigo I, Iganga, Uganda",0.0,1,0.9439
+ID_22D77532,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",48.0,0,0.4212
+ID_C8D6B3EE,"Kayanga, Mitooma, Western Region, Uganda",52.0,1,0.5219
+ID_BFF5DE26,"Buseyi, Iganga, Uganda",1.0,1,0.9391
+ID_A72C1369,"Nabitovu, Iganga, Uganda",78.0,0,0.1864
+ID_5062503C,"Kayanga, Mitooma, Western Region, Uganda",0.0,1,0.9151
+ID_A2F2E5E6,"Bubago, Kamuli, Uganda",65.0,0,0.2125
+ID_5BAACDFE,"Lubaale, Lwemiyaga, Sembabule, Uganda",0.0,1,0.902
+ID_F6AFCC99,"Nakigo I, Iganga, Uganda",1.0,1,0.9565
+ID_F54AA6DE,"Buseyi, Iganga, Uganda",2.0,1,0.9476
+ID_5D247138,"Buseyi, Iganga, Uganda",1.0,1,0.9479
+ID_5F839CA2,"Busowobi Central, Iganga, Uganda",1.0,1,0.9395
+ID_D04A96CC,"Busowobi Central, Iganga, Uganda",12.0,1,0.6415
+ID_9A614080,"Lubaale, Lwemiyaga, Sembabule, Uganda",92.0,0,0.2662
+ID_1731B0E1,"Bukoteka, Bugweri, Uganda",5.0,1,0.872
+ID_E012245E,"Nabitovu, Iganga, Uganda",1.0,1,0.7378
+ID_4588F2E5,"Busowobi Central, Iganga, Uganda",0.0,1,0.933
+ID_8454A209,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",69.0,0,0.2922
+ID_9293E58F,"Lubaale, Lwemiyaga, Sembabule, Uganda",8.0,1,0.6531
+ID_8D84F4BA,"Buseyi, Iganga, Uganda",0.0,1,0.9355
+ID_7623AA39,"Buseyi, Iganga, Uganda",78.0,0,0.1806
+ID_ED18E367,"Buseyi, Iganga, Uganda",26.0,0,0.4377
+ID_98E829DD,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",40.0,1,0.531
+ID_22BFF34D,"Lubaale, Lwemiyaga, Sembabule, Uganda",0.0,1,0.863
+ID_0167AD33,"Buseyi, Iganga, Uganda",0.0,1,0.947
+ID_76A60DA1,"Buseyi, Iganga, Uganda",80.0,0,0.2236
+ID_04F500FF,"Busowobi Central, Iganga, Uganda",49.0,0,0.3355
+ID_46ECC605,"Lubaale, Lwemiyaga, Sembabule, Uganda",23.0,1,0.5173
+ID_614EEDC9,"Busowobi Central, Iganga, Uganda",2.0,1,0.9551
+ID_6FECC7E5,"Lubaale, Lwemiyaga, Sembabule, Uganda",28.0,1,0.5565
+ID_2C9C0305,"Nabitovu, Iganga, Uganda",2.0,1,0.9099
+ID_F7B32980,"Nakalama, Iganga, Uganda",3.0,1,0.8644
+ID_BBD58F09,"Lubaale, Lwemiyaga, Sembabule, Uganda",0.0,1,0.9212
+ID_302E21FD,"Nabitovu, Iganga, Uganda",0.0,1,0.8933
+ID_2A383365,"Matovu, Bugweri, Uganda",1.0,1,0.9123
+ID_52FBB47E,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",35.0,1,0.5422
+ID_31CAA276,"Nabitovu, Iganga, Uganda",3.0,1,0.8539
+ID_37081CA2,"Bukoteka, Bugweri, Uganda",0.0,1,0.9292
+ID_CB8E4CF3,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",1.0,1,0.8929
+ID_F47B39FB,"Nabitovu, Iganga, Uganda",43.0,0,0.3797
+ID_FCC643CF,"Nabitovu, Iganga, Uganda",30.0,1,0.6078
+ID_27D6A018,"Nabitovu, Iganga, Uganda",77.0,0,0.2369
+ID_4FD92E7F,"Matovu, Bugweri, Uganda",4.0,1,0.8377
+ID_5EA52FD4,"Nabitovu, Iganga, Uganda",0.0,1,0.914
+ID_B617A0B2,"Lubaale, Lwemiyaga, Sembabule, Uganda",2.0,1,0.8337
+ID_782478AF,"Buseyi, Iganga, Uganda",6.0,1,0.7508
+ID_38EC8944,"Nabitovu, Iganga, Uganda",10.0,1,0.5315
+ID_1ACDD97F,"Buseyi, Iganga, Uganda",0.0,1,0.9089
+ID_9EDB4157,"Nabitovu, Iganga, Uganda",54.0,0,0.4225
+ID_05CC5051,"Bubago, Kamuli, Uganda",0.0,1,0.9243
+ID_A8D54989,"Nakigo I, Iganga, Uganda",96.0,0,0.1905
+ID_FE510473,"Kayanga, Mitooma, Western Region, Uganda",0.0,1,0.8758
+ID_04B8CE61,"Matovu, Bugweri, Uganda",12.0,1,0.5193
+ID_3B5B271A,"Kayanga, Mitooma, Western Region, Uganda",2.0,1,0.8798
+ID_1DEE523A,"Nabitovu, Iganga, Uganda",87.0,0,0.1904
+ID_1E95D879,"Matovu, Bugweri, Uganda",0.0,1,0.9178
+ID_71B160EE,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",6.0,1,0.6807
+ID_2A596B35,"Lubaale, Lwemiyaga, Sembabule, Uganda",70.0,0,0.2797
+ID_15486BB9,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",1.0,1,0.8208
+ID_C0ABA923,"Busowobi Central, Iganga, Uganda",80.0,0,0.2195
+ID_B3BE1FE9,"Busowobi Central, Iganga, Uganda",52.0,1,0.5136
+ID_F50E013F,"Kayanga, Mitooma, Western Region, Uganda",0.0,1,0.8964
+ID_3F61C60B,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",77.0,0,0.328
+ID_3F1E2CD8,"Nabitovu, Iganga, Uganda",0.0,1,0.9039
+ID_0A971289,"Nakalama, Iganga, Uganda",0.0,1,0.9521
+ID_03E2D383,"Buseyi, Iganga, Uganda",0.0,1,0.9378
+ID_5D204076,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",0.0,1,0.8722
+ID_0686654B,"Busowobi Central, Iganga, Uganda",14.0,0,0.3504
+ID_D0B4DE66,"Nakigo I, Iganga, Uganda",11.0,1,0.6823
+ID_7126CFA9,"Bukoteka, Bugweri, Uganda",0.0,1,0.9358
+ID_A2486114,"Nabitovu, Iganga, Uganda",0.0,1,0.7243
+ID_5E476866,"Busowobi Central, Iganga, Uganda",0.0,1,0.769
+ID_D7E29E78,"Kayanga, Mitooma, Western Region, Uganda",4.0,1,0.7955
+ID_A401EE14,"Buseyi, Iganga, Uganda",0.0,1,0.8853
+ID_4FC64B34,"Lubaale, Lwemiyaga, Sembabule, Uganda",1.0,1,0.9225
+ID_D4F633DD,"Bukoteka, Bugweri, Uganda",30.0,0,0.4351
+ID_A0C3071F,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",2.0,1,0.8634
+ID_BBCAFC5F,"Busowobi Central, Iganga, Uganda",2.0,1,0.9497
+ID_9ADBC631,"Nabitovu, Iganga, Uganda",58.0,0,0.3065
+ID_7F302EC2,"Nabitovu, Iganga, Uganda",0.0,1,0.911
+ID_6B5C208F,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",56.0,1,0.5148
+ID_83892D2F,"Busowobi Central, Iganga, Uganda",22.0,1,0.5437
+ID_EFE92331,"Kayanga, Mitooma, Western Region, Uganda",0.0,1,0.8851
+ID_CB26602E,"Busowobi Central, Iganga, Uganda",30.0,1,0.5709
+ID_9A43B5BC,"Bubago, Kamuli, Uganda",2.0,1,0.9284
+ID_5A135691,"Bubago, Kamuli, Uganda",16.0,0,0.3851
+ID_EE841349,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",0.0,1,0.8944
+ID_75CD9AED,"Matovu, Bugweri, Uganda",7.0,1,0.5799
+ID_5388DDBA,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",0.0,1,0.9028
+ID_E429B966,"Bubago, Kamuli, Uganda",0.0,1,0.9008
+ID_35E9CE90,"Kayanga, Mitooma, Western Region, Uganda",102.0,0,0.242
+ID_72B016C7,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",70.0,0,0.2778
+ID_CC5072C7,"Matovu, Bugweri, Uganda",84.0,0,0.2111
+ID_9D858406,"Buseyi, Iganga, Uganda",36.0,0,0.4346
+ID_FA606576,"Bubago, Kamuli, Uganda",4.0,1,0.8525
+ID_99410CC9,"Nabitovu, Iganga, Uganda",4.0,1,0.8578
+ID_22C205EB,"Nabitovu, Iganga, Uganda",0.0,1,0.9018
+ID_006DCA07,"Busowobi Central, Iganga, Uganda",50.0,0,0.4857
+ID_D3540D0E,"Nabitovu, Iganga, Uganda",9.0,1,0.5977
+ID_B181CD3F,"Buseyi, Iganga, Uganda",92.0,0,0.1989
+ID_8F219D52,"Busowobi Central, Iganga, Uganda",10.0,1,0.6382
+ID_5ED91935,"Buseyi, Iganga, Uganda",5.0,1,0.8561
+ID_771470D7,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",4.0,1,0.7726
+ID_73CAE2AE,"Busowobi Central, Iganga, Uganda",0.0,1,0.8717
+ID_49EE564D,"Nabitovu, Iganga, Uganda",91.0,0,0.2857
+ID_C65FCF01,"Kayanga, Mitooma, Western Region, Uganda",80.0,0,0.3374
+ID_4A540B83,"Lubaale, Lwemiyaga, Sembabule, Uganda",0.0,1,0.8135
+ID_D03EB2D5,"Nabitovu, Iganga, Uganda",7.0,1,0.7197
+ID_1525DC3E,"Lubaale, Lwemiyaga, Sembabule, Uganda",0.0,1,0.8448
+ID_E6A88E0D,"Matovu, Bugweri, Uganda",2.0,1,0.891
+ID_5D3867EB,"Buseyi, Iganga, Uganda",0.0,1,0.9152
+ID_EA33EC25,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",7.0,1,0.6676
+ID_1D677930,"Buseyi, Iganga, Uganda",10.0,1,0.6747
+ID_B53D5B90,"Lubaale, Lwemiyaga, Sembabule, Uganda",0.0,1,0.8579
+ID_50FFD280,"Buseyi, Iganga, Uganda",1.0,1,0.941
+ID_2BDC8AA4,"Nabitovu, Iganga, Uganda",0.0,1,0.8017
+ID_B3605B4D,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",60.0,0,0.4794
+ID_AE47F0F7,"Kayanga, Mitooma, Western Region, Uganda",0.0,1,0.8439
+ID_16A018CB,"Nabitovu, Iganga, Uganda",0.0,1,0.8345
+ID_720785CB,"Lubaale, Lwemiyaga, Sembabule, Uganda",0.0,1,0.8002
+ID_B799239D,"Nabitovu, Iganga, Uganda",0.0,1,0.8775
+ID_437ED2F1,"Buseyi, Iganga, Uganda",0.0,1,0.6633
+ID_7D5813AC,"Busowobi Central, Iganga, Uganda",0.0,1,0.7821
+ID_D3CAE29D,"Busowobi Central, Iganga, Uganda",0.0,1,0.6214
+ID_144620C3,"Bukoteka, Bugweri, Uganda",75.0,0,0.327
+ID_52C8952F,"Busowobi Central, Iganga, Uganda",0.0,1,0.6409
+ID_884EA7F1,"Buseyi, Iganga, Uganda",6.0,1,0.7634
+ID_E6A9BFC0,"Bubago, Kamuli, Uganda",55.0,0,0.4472
+ID_DBC768CB,"Lubaale, Lwemiyaga, Sembabule, Uganda",0.0,1,0.5179
+ID_7784F392,"Nabitovu, Iganga, Uganda",0.0,1,0.6794
+ID_7B9B4263,"Nabitovu, Iganga, Uganda",5.0,1,0.7955
+ID_B1CF77F8,"Busowobi Central, Iganga, Uganda",92.0,0,0.311
+ID_A1A94174,"Nabitovu, Iganga, Uganda",9.0,1,0.7267
+ID_CF2E8085,"Kayanga, Mitooma, Western Region, Uganda",70.0,0,0.2707
+ID_DB02126F,"Nakalama, Iganga, Uganda",0.0,1,0.6957
+ID_49882C60,"Busowobi Central, Iganga, Uganda",56.0,0,0.4424
+ID_C63D56D5,"Busowobi Central, Iganga, Uganda",2.0,1,0.8405
+ID_02D51717,"Bukoteka, Bugweri, Uganda",0.0,1,0.6336
+ID_954CBC81,"Nabitovu, Iganga, Uganda",56.0,0,0.3936
+ID_C055BEFC,"Kayanga, Mitooma, Western Region, Uganda",1.0,1,0.8337
+ID_AC683379,"Bukoteka, Bugweri, Uganda",4.0,1,0.8099
+ID_9E7DBF53,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",43.0,1,0.568
+ID_5EB875B2,"Nabitovu, Iganga, Uganda",2.0,1,0.7497
+ID_5E77E448,"Kayanga, Mitooma, Western Region, Uganda",0.0,1,0.5778
+ID_CC3F86C7,"Bukoteka, Bugweri, Uganda",0.0,0,0.4539
+ID_2F4A5A96,"Busowobi Central, Iganga, Uganda",0.0,0,0.4356
+ID_8287C57C,"Lubaale, Lwemiyaga, Sembabule, Uganda",0.0,1,0.6047
+ID_A6AD2CBC,"Lubaale, Lwemiyaga, Sembabule, Uganda",0.0,1,0.6244
+ID_A82A687F,"Nakalama, Iganga, Uganda",53.0,0,0.4215
+ID_701AC83D,"Bukoteka, Bugweri, Uganda",0.0,1,0.6266
+ID_57727844,"Busowobi Central, Iganga, Uganda",48.0,0,0.4777
+ID_94CEB354,"Kayanga, Mitooma, Western Region, Uganda",0.0,1,0.636
+ID_50E3E2AE,"Busowobi Central, Iganga, Uganda",0.0,1,0.6074
+ID_646D617F,"Buseyi, Iganga, Uganda",33.0,0,0.357
+ID_2E1B02E1,"Lubaale, Lwemiyaga, Sembabule, Uganda",0.0,1,0.6349
+ID_200A3BC5,"Nabitovu, Iganga, Uganda",0.0,1,0.5628
+ID_4AF83B98,"Nakalama, Iganga, Uganda",70.0,0,0.2072
+ID_A325DAA1,"Nabitovu, Iganga, Uganda",0.0,1,0.6002
+ID_297F9520,"Nabitovu, Iganga, Uganda",45.0,0,0.2818
+ID_50B18C66,"Kayanga, Mitooma, Western Region, Uganda",39.0,0,0.3336
+ID_B888E881,"Buseyi, Iganga, Uganda",0.0,1,0.6757
+ID_6A693FA9,"Nabitovu, Iganga, Uganda",85.0,0,0.2829
+ID_F570FEDB,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",0.0,1,0.5556
+ID_13B39D72,"Busowobi Central, Iganga, Uganda",62.0,0,0.2138
+ID_D992BD42,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",78.0,0,0.3523
+ID_814BFE2A,"Bubago, Kamuli, Uganda",0.0,1,0.6072
+ID_D411550E,"Busowobi Central, Iganga, Uganda",0.0,1,0.6607
+ID_2892CFC2,"Nabitovu, Iganga, Uganda",5.0,1,0.8462
+ID_585EE8A5,"Buseyi, Iganga, Uganda",0.0,1,0.6746
+ID_47F36258,"Lubaale, Lwemiyaga, Sembabule, Uganda",4.0,1,0.7773
+ID_086BF3D6,"Matovu, Bugweri, Uganda",0.0,1,0.5732
+ID_8CA9541B,"Lubaale, Lwemiyaga, Sembabule, Uganda",0.0,1,0.6501
+ID_8002205A,"Bukoteka, Bugweri, Uganda",3.0,1,0.7183
+ID_85B6A3C2,"Nabitovu, Iganga, Uganda",0.0,1,0.5776
+ID_5AD2BD30,"Lubaale, Lwemiyaga, Sembabule, Uganda",2.0,1,0.8383
+ID_1963EFB3,"Buseyi, Iganga, Uganda",46.0,0,0.4533
+ID_7395017A,"Matovu, Bugweri, Uganda",5.0,1,0.6895
+ID_E61EC312,"Lubaale, Lwemiyaga, Sembabule, Uganda",0.0,1,0.5759
+ID_AB569713,"Buseyi, Iganga, Uganda",0.0,1,0.5309
+ID_E94C9321,"Buseyi, Iganga, Uganda",0.0,1,0.605
+ID_945A8A14,"Nakalama, Iganga, Uganda",0.0,1,0.5945
+ID_D9505F8B,"Buseyi, Iganga, Uganda",3.0,1,0.8727
+ID_07D37772,"Bukoteka, Bugweri, Uganda",0.0,1,0.691
+ID_C9BE095C,"Kayanga, Mitooma, Western Region, Uganda",17.0,1,0.5396
+ID_F95A30AB,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",76.0,0,0.3606
+ID_F5CCC3CE,"Bubago, Kamuli, Uganda",0.0,1,0.5477
+ID_C371D420,"Nabitovu, Iganga, Uganda",0.0,1,0.5316
+ID_3DEE48F8,"Matovu, Bugweri, Uganda",0.0,0,0.4977
+ID_BA75D1F6,"Kayanga, Mitooma, Western Region, Uganda",77.0,0,0.3224
+ID_B41984EB,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",0.0,1,0.6245
+ID_131B2628,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",1.0,1,0.7562
+ID_0580C84E,"Nabitovu, Iganga, Uganda",0.0,1,0.5994
+ID_C575D4C2,"Kayanga, Mitooma, Western Region, Uganda",0.0,1,0.6604
+ID_D17A03A7,"Nabitovu, Iganga, Uganda",49.0,0,0.4345
+ID_7B345817,"Matovu, Bugweri, Uganda",0.0,1,0.6865
+ID_005ED879,"Bukoteka, Bugweri, Uganda",0.0,1,0.6669
+ID_1690A21F,"Nabitovu, Iganga, Uganda",20.0,0,0.3782
+ID_2FD873B7,"Buseyi, Iganga, Uganda",18.0,1,0.5194
+ID_3FA81345,"Nabitovu, Iganga, Uganda",0.0,1,0.6346
+ID_88FA7808,"Buseyi, Iganga, Uganda",0.0,1,0.6725
+ID_1F0D149C,"Buseyi, Iganga, Uganda",71.0,0,0.2199
+ID_3376BE57,"Lubaale, Lwemiyaga, Sembabule, Uganda",0.0,1,0.5494
+ID_131E28BE,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",0.0,1,0.5134
+ID_F2090260,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",43.0,0,0.3781
+ID_08DABC1A,"Buseyi, Iganga, Uganda",2.0,1,0.7177
+ID_52B36550,"Lubaale, Lwemiyaga, Sembabule, Uganda",0.0,1,0.652
+ID_2EDED264,"Nabitovu, Iganga, Uganda",8.0,1,0.5566
+ID_8E75754A,"Lubaale, Lwemiyaga, Sembabule, Uganda",0.0,1,0.6215
+ID_7287BC35,"Busowobi Central, Iganga, Uganda",0.0,1,0.6456
+ID_866D32E0,"Buseyi, Iganga, Uganda",75.0,0,0.2535
+ID_578F79E1,"Buseyi, Iganga, Uganda",22.0,0,0.4711
+ID_AAB742CE,"Nakalama, Iganga, Uganda",88.0,0,0.1731
+ID_15DCC4A1,"Matovu, Bugweri, Uganda",6.0,1,0.7229
+ID_79856E17,"Lubaale, Lwemiyaga, Sembabule, Uganda",0.0,1,0.672
+ID_48EDA830,"Buseyi, Iganga, Uganda",0.0,1,0.8023
+ID_13E3897A,"Bukoteka, Bugweri, Uganda",0.0,1,0.6807
+ID_339328A8,"Buseyi, Iganga, Uganda",3.0,1,0.7997
+ID_A5B08786,"Nabitovu, Iganga, Uganda",3.0,1,0.792
+ID_76479068,"Lubaale, Lwemiyaga, Sembabule, Uganda",0.0,1,0.6505
+ID_213771F2,"Buseyi, Iganga, Uganda",24.0,0,0.3923
+ID_CFE5920E,"Busowobi Central, Iganga, Uganda",0.0,1,0.6038
+ID_044494D0,"Bubago, Kamuli, Uganda",0.0,1,0.5983
+ID_38964A48,"Buseyi, Iganga, Uganda",0.0,1,0.6028
+ID_AF48463A,"Busowobi Central, Iganga, Uganda",0.0,1,0.6118
+ID_A47C81B0,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",0.0,1,0.5703
+ID_363BF066,"Nakalama, Iganga, Uganda",3.0,1,0.8029
+ID_319F9F11,"Lubaale, Lwemiyaga, Sembabule, Uganda",0.0,1,0.6188
+ID_FA327E0E,"Nakalama, Iganga, Uganda",0.0,1,0.6427
+ID_8B47DDFF,"Lubaale, Lwemiyaga, Sembabule, Uganda",0.0,1,0.6863
+ID_7C2091B9,"Lubaale, Lwemiyaga, Sembabule, Uganda",70.0,0,0.2879
+ID_6EE69B0D,"Busowobi Central, Iganga, Uganda",0.0,1,0.6186
+ID_3EC4D865,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",0.0,1,0.6176
+ID_6EF127B9,"Lubaale, Lwemiyaga, Sembabule, Uganda",0.0,1,0.59
+ID_6212C6A0,"Nabitovu, Iganga, Uganda",0.0,1,0.5948
+ID_73BD9B55,"Nabitovu, Iganga, Uganda",0.0,1,0.5633
+ID_48710A33,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",17.0,0,0.4679
+ID_9F378BBA,"Nakalama, Iganga, Uganda",0.0,1,0.613
+ID_F1F95B68,"Nabitovu, Iganga, Uganda",0.0,1,0.5975
+ID_36C7DD36,"Lubaale, Lwemiyaga, Sembabule, Uganda",1.0,1,0.7692
+ID_D2049886,"Busowobi Central, Iganga, Uganda",0.0,1,0.6249
+ID_C587EF64,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",0.0,1,0.6115
+ID_42F42752,"Nabitovu, Iganga, Uganda",0.0,1,0.6897
+ID_5079E721,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",5.0,1,0.7351
+ID_BEDC9979,"Matovu, Bugweri, Uganda",75.0,0,0.2249
+ID_EFCB896F,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",0.0,1,0.5156
+ID_193B5730,"Nabitovu, Iganga, Uganda",0.0,1,0.6548
+ID_B00D5BE9,"Buseyi, Iganga, Uganda",0.0,1,0.6213
+ID_09CC6075,"Buseyi, Iganga, Uganda",56.0,0,0.4805
+ID_ACB0BFAA,"Lubaale, Lwemiyaga, Sembabule, Uganda",80.0,0,0.3192
+ID_919A1A44,"Buseyi, Iganga, Uganda",0.0,1,0.6622
+ID_2553FC19,"Bubago, Kamuli, Uganda",2.0,1,0.8855
+ID_89282CE8,"Matovu, Bugweri, Uganda",0.0,1,0.6233
+ID_A4A83A70,"Nakalama, Iganga, Uganda",0.0,1,0.6448
+ID_9D58A389,"Nabitovu, Iganga, Uganda",80.0,0,0.2699
+ID_39FEA5BE,"Buseyi, Iganga, Uganda",0.0,1,0.5547
+ID_4DF5742A,"Busowobi Central, Iganga, Uganda",3.0,1,0.79
+ID_D89E7EB1,"Matovu, Bugweri, Uganda",0.0,1,0.6271
+ID_378362AC,"Buseyi, Iganga, Uganda",0.0,1,0.6189
+ID_E005FD7B,"Matovu, Bugweri, Uganda",0.0,1,0.5168
+ID_6D221F3F,"Nakalama, Iganga, Uganda",48.0,0,0.4581
+ID_1CCA366E,"Bukoteka, Bugweri, Uganda",0.0,1,0.6516
+ID_3E15F61C,"Buseyi, Iganga, Uganda",0.0,1,0.614
+ID_B3062E82,"Buseyi, Iganga, Uganda",64.0,0,0.2279
+ID_E7C58C9F,"Nabitovu, Iganga, Uganda",0.0,1,0.652
+ID_9A30F0A1,"Matovu, Bugweri, Uganda",0.0,1,0.5901
+ID_A9E32FDF,"Matovu, Bugweri, Uganda",0.0,1,0.6682
+ID_D1C04988,"Lubaale, Lwemiyaga, Sembabule, Uganda",0.0,1,0.6825
+ID_86FD2E5E,"Matovu, Bugweri, Uganda",0.0,1,0.6422
+ID_F85084F1,"Nakalama, Iganga, Uganda",0.0,1,0.6074
+ID_6C79B80E,"Busowobi Central, Iganga, Uganda",22.0,0,0.4516
+ID_641E6DFE,"Nakalama, Iganga, Uganda",0.0,1,0.7534
+ID_7441A196,"Nabitovu, Iganga, Uganda",69.0,0,0.2654
+ID_1564B9F5,"Nabitovu, Iganga, Uganda",0.0,1,0.6739
+ID_931B5FE1,"Busowobi Central, Iganga, Uganda",0.0,1,0.5523
+ID_637D9E73,"Lubaale, Lwemiyaga, Sembabule, Uganda",0.0,1,0.6371
+ID_2C3E9488,"Busowobi Central, Iganga, Uganda",90.0,0,0.2223
+ID_F54DC975,"Nabitovu, Iganga, Uganda",22.0,0,0.3585
+ID_F7FCC396,"Lubaale, Lwemiyaga, Sembabule, Uganda",0.0,1,0.6348
+ID_8F61D00C,"Nabitovu, Iganga, Uganda",0.0,1,0.5673
+ID_890F1B88,"Kayanga, Mitooma, Western Region, Uganda",0.0,1,0.7081
+ID_8FA74192,"Matovu, Bugweri, Uganda",0.0,1,0.6277
+ID_69E42528,"Lubaale, Lwemiyaga, Sembabule, Uganda",0.0,1,0.6552
+ID_44325939,"Lubaale, Lwemiyaga, Sembabule, Uganda",0.0,1,0.6096
+ID_CF88F53D,"Busowobi Central, Iganga, Uganda",2.0,1,0.7974
+ID_25AE799B,"Buseyi, Iganga, Uganda",74.0,0,0.1698
+ID_D1479C87,"Nabitovu, Iganga, Uganda",0.0,1,0.5708
+ID_010986EF,"Nabitovu, Iganga, Uganda",2.0,1,0.7077
+ID_7F3812BB,"Matovu, Bugweri, Uganda",1.0,1,0.6489
+ID_9C186D11,"Buseyi, Iganga, Uganda",0.0,1,0.5949
+ID_AE1D5DDC,"Kayanga, Mitooma, Western Region, Uganda",0.0,1,0.6508
+ID_F637D491,"Kayanga, Mitooma, Western Region, Uganda",0.0,1,0.6772
+ID_D851C917,"Bukoteka, Bugweri, Uganda",0.0,1,0.6424
+ID_E52AD25B,"Nabitovu, Iganga, Uganda",0.0,1,0.532
+ID_C6F9F1B4,"Bubago, Kamuli, Uganda",0.0,1,0.6502
+ID_DB23A499,"Busowobi Central, Iganga, Uganda",30.0,1,0.5915
+ID_57C6B9E3,"Kayanga, Mitooma, Western Region, Uganda",0.0,1,0.6196
+ID_FBEAD3BE,"Kayanga, Mitooma, Western Region, Uganda",78.0,0,0.3578
+ID_D51839F8,"Bubago, Kamuli, Uganda",0.0,1,0.6168
+ID_C222079F,"Bubago, Kamuli, Uganda",0.0,1,0.5784
+ID_E52BA1F9,"Buseyi, Iganga, Uganda",36.0,0,0.3354
+ID_8F82CE3F,"Matovu, Bugweri, Uganda",0.0,0,0.4867
+ID_465E85C8,"Nakalama, Iganga, Uganda",0.0,1,0.69
+ID_73252921,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",0.0,1,0.5019
+ID_88085FD6,"Nabitovu, Iganga, Uganda",0.0,1,0.5747
+ID_1880C4DA,"Buseyi, Iganga, Uganda",43.0,1,0.5145
+ID_83DE95DB,"Busowobi Central, Iganga, Uganda",23.0,0,0.4436
+ID_C42E904C,"Lubaale, Lwemiyaga, Sembabule, Uganda",0.0,1,0.6163
+ID_1505E510,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",0.0,1,0.6384
+ID_ABCD6735,"Nakalama, Iganga, Uganda",0.0,0,0.4981
+ID_7F075023,"Nabitovu, Iganga, Uganda",3.0,1,0.835
+ID_A10C2622,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",0.0,1,0.5311
+ID_349450A8,"Nabitovu, Iganga, Uganda",0.0,1,0.5852
+ID_56BD98C0,"Nakalama, Iganga, Uganda",75.0,0,0.1354
+ID_79652E47,"Nakalama, Iganga, Uganda",56.0,0,0.3839
+ID_153F5F06,"Buseyi, Iganga, Uganda",0.0,1,0.573
+ID_F066081E,"Bubago, Kamuli, Uganda",0.0,1,0.5832
+ID_8BCEDF1C,"Kayanga, Mitooma, Western Region, Uganda",0.0,1,0.6299
+ID_97657485,"Bubago, Kamuli, Uganda",0.0,1,0.6222
+ID_D586D676,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",0.0,1,0.5388
+ID_F5C6DBD2,"Kayanga, Mitooma, Western Region, Uganda",0.0,1,0.5742
+ID_9A09C017,"Buseyi, Iganga, Uganda",0.0,1,0.6187
+ID_17D6C3FF,"Busowobi Central, Iganga, Uganda",36.0,0,0.4659
+ID_DFBD516A,"Buseyi, Iganga, Uganda",0.0,1,0.6735
+ID_9EF6CCE1,"Nakalama, Iganga, Uganda",32.0,1,0.5406
+ID_7F734618,"Busowobi Central, Iganga, Uganda",85.0,0,0.2466
+ID_DE3B27E2,"Kayanga, Mitooma, Western Region, Uganda",0.0,1,0.5822
+ID_C88525D4,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",57.0,0,0.4119
+ID_7B1F877F,"Bubago, Kamuli, Uganda",0.0,1,0.6485
+ID_74EC6B97,"Kayanga, Mitooma, Western Region, Uganda",0.0,1,0.7025
+ID_B51D88FA,"Bukoteka, Bugweri, Uganda",0.0,1,0.6455
+ID_4E93276E,"Busowobi Central, Iganga, Uganda",0.0,1,0.6661
+ID_89E21611,"Bukoteka, Bugweri, Uganda",0.0,1,0.692
+ID_DA038928,"Buseyi, Iganga, Uganda",0.0,1,0.6233
+ID_41919990,"Nabitovu, Iganga, Uganda",0.0,1,0.5368
+ID_C7CF54E8,"Bubago, Kamuli, Uganda",0.0,1,0.7061
+ID_013744F3,"Nakalama, Iganga, Uganda",0.0,1,0.6704
+ID_5C7FBC6B,"Busowobi Central, Iganga, Uganda",0.0,1,0.7521
+ID_BDADE0D7,"Lubaale, Lwemiyaga, Sembabule, Uganda",0.0,0,0.4645
+ID_8DF883D2,"Bubago, Kamuli, Uganda",25.0,0,0.3682
+ID_0676190A,"Bukoteka, Bugweri, Uganda",0.0,1,0.6557
+ID_56E935BA,"Lubaale, Lwemiyaga, Sembabule, Uganda",0.0,1,0.726
+ID_4DF41587,"Busowobi Central, Iganga, Uganda",0.0,1,0.735
+ID_3F2C77EB,"Nabitovu, Iganga, Uganda",80.0,0,0.2034
+ID_8BDC07EF,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",0.0,1,0.6357
+ID_BF8D1B66,"Buseyi, Iganga, Uganda",35.0,0,0.4356
+ID_451155EB,"Nakalama, Iganga, Uganda",0.0,1,0.7007
+ID_C9349F29,"Matovu, Bugweri, Uganda",0.0,1,0.6225
+ID_36BA6093,"Nabitovu, Iganga, Uganda",0.0,1,0.6041
+ID_35CECC9A,"Matovu, Bugweri, Uganda",0.0,1,0.7293
+ID_BBF46F32,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",1.0,1,0.789
+ID_217B5C98,"Buseyi, Iganga, Uganda",0.0,1,0.5663
+ID_3DBE7E47,"Buseyi, Iganga, Uganda",54.0,0,0.465
+ID_FA776E81,"Busowobi Central, Iganga, Uganda",1.0,1,0.7881
+ID_E29DADEA,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",6.0,1,0.5564
+ID_911AD860,"Bunyama, Kagoonya, Bujumba, Kalangala, Uganda",38.0,1,0.5902
+ID_CAC43CF7,"Nabitovu, Iganga, Uganda",0.0,1,0.6527
+ID_A3FBDDCC,"Bukoteka, Bugweri, Uganda",0.0,1,0.5696
+ID_A6652C52,"Lubaale, Lwemiyaga, Sembabule, Uganda",7.0,1,0.6798
+ID_82DEF492,"Matovu, Bugweri, Uganda",0.0,1,0.6365
