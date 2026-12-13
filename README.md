@@ -1,1 +1,1 @@
-# diamond-climate-predict.ipynb
+# diamond-climate-predict.ipynb this predict health conditions and climate risk among various zones and regions in a particular place depending on the type of  gender,  maturity level (young and adult).
